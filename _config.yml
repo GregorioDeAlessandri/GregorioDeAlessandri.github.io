@@ -35,7 +35,7 @@ photo: ""
 # Quadro in testata (homepage). Carica l'immagine in assets/images/hero.jpg
 # (larga almeno 1800 px). Lascia hero_image: "" per non mostrarla.
 hero_image: "/assets/images/hero.jpg"
-hero_credit: "Thomas Cole, <em>The Oxbow</em> (1836), Metropolitan Museum of Art — public domain"
+hero_credit: "Albert Bierstadt, <em>Among the Sierra Nevada, California</em> (1868), Smithsonian American Art Museum — public domain"
 
 # Profili esterni — "" = nascosto
 social:
