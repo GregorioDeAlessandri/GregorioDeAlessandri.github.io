@@ -1,0 +1,6 @@
+# NEWS — la voce più recente va in cima.
+# Il campo "text" accetta HTML (link, corsivo...).
+- date: "2026"
+  text: "Paper published in <em>Environmental and Resource Economics</em> (<a href=\"https://doi.org/10.1007/s10640-026-01098-x\" target=\"_blank\" rel=\"noopener\">DOI</a>)."
+- date: "2026"
+  text: "Visiting researcher at the Institute for Atmospheric Sciences and Climate Change (ICAyCC), UNAM, Mexico City."

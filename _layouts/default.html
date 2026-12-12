@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang | default: 'en' }}">
+<head>
+{% include head.html %}
+</head>
+<body>
+  {% include nav.html %}
+  {% if page.hero and site.hero_image != "" %}
+  <div class="hero" style="background-image: url('{{ site.hero_image | relative_url }}');">
+    <div class="hero-shade"></div>
+    {% if site.hero_credit != "" %}<p class="hero-credit">{{ site.hero_credit }}</p>{% endif %}
+  </div>
+  {% endif %}
+  <main class="page-content">
+    <div class="wrapper">
+      {{ content }}
+    </div>
+  </main>
+  {% include footer.html %}
+</body>
+</html>
