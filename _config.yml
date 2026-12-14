@@ -26,11 +26,11 @@ job_market: "I am on the academic job market and available from September 2027."
 
 # Percorso del CV. Carica il PDF in assets/pdf/cv.pdf oppure incolla un link
 # (es. Google Drive). Lascia "" per nascondere il pulsante.
-cv: ""
+cv: "/assets/pdf/cv.pdf"
 
 # Foto profilo: carica assets/images/profile.jpg e scrivi qui il percorso.
 # Lascia "" per non mostrare la foto.
-photo: ""
+photo: "/assets/images/profile.jpg"
 
 # Quadro in testata (homepage). Carica l'immagine in assets/images/hero.jpg
 # (larga almeno 1800 px). Lascia hero_image: "" per non mostrarla.
