@@ -1,0 +1,182 @@
+/* =========================================================
+   Gregorio De Alessandri — academic site
+   Cambia i colori qui sotto per cambiare l'aspetto del sito.
+   ========================================================= */
+:root {
+  --ink: #1d2320;
+  --paper: #fbfaf7;
+  --accent: #1f5a44;        /* verde bosco */
+  --accent-soft: #e6efe9;
+  --muted: #5f6763;
+  --rule: #e3e1da;
+  --serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+  --sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  --max: 820px;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+body {
+  margin: 0;
+  font-family: var(--sans);
+  font-size: 16.5px;
+  line-height: 1.7;
+  color: var(--ink);
+  background: var(--paper);
+  -webkit-font-smoothing: antialiased;
+}
+.wrapper { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
+
+h1, h2, h3, h4 { font-family: var(--serif); font-weight: 600; line-height: 1.25; color: var(--ink); }
+h1 { font-size: 2.2rem; margin: 0 0 .2em; letter-spacing: -0.01em; }
+h2 {
+  font-size: 1.5rem; margin: 2.4em 0 .8em; padding-bottom: .35em;
+  border-bottom: 1px solid var(--rule);
+}
+h3 {
+  font-family: var(--sans); font-size: .78rem; font-weight: 600;
+  text-transform: uppercase; letter-spacing: .12em; color: var(--muted);
+  margin: 2em 0 .6em;
+}
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; text-underline-offset: 3px; }
+p { margin: 0 0 1em; }
+
+/* ---------- Header ---------- */
+.site-header {
+  position: sticky; top: 0; z-index: 10;
+  background: rgba(251, 250, 247, .92);
+  backdrop-filter: blur(6px);
+  border-bottom: 1px solid var(--rule);
+}
+.nav-wrapper { display: flex; align-items: center; justify-content: space-between; min-height: 62px; }
+.site-title { font-family: var(--serif); font-size: 1.15rem; font-weight: 600; color: var(--ink); }
+.site-title:hover { text-decoration: none; color: var(--accent); }
+.site-nav { display: flex; gap: 26px; }
+.site-nav a { color: var(--muted); font-size: .92rem; font-weight: 500; }
+.site-nav a:hover { color: var(--accent); text-decoration: none; }
+.nav-toggle, .nav-toggle-label { display: none; }
+
+/* ---------- Quadro in testata ---------- */
+.hero {
+  position: relative; height: 340px;
+  background-color: #cfd8c8;
+  background-size: cover; background-position: center 40%;
+  border-bottom: 1px solid var(--rule);
+}
+.hero-shade {
+  position: absolute; inset: 0;
+  background: linear-gradient(to bottom, rgba(251,250,247,0) 55%, var(--paper) 100%);
+}
+.hero-credit {
+  position: absolute; right: 14px; top: 10px; margin: 0;
+  font-size: .72rem; color: var(--muted); background: rgba(251,250,247,.8);
+  padding: 1px 8px; border-radius: 3px;
+}
+.hero + .page-content { padding-top: 0; margin-top: -70px; position: relative; }
+.hero + .page-content .intro {
+  background: var(--paper); border-radius: 10px; padding: 32px 36px;
+  box-shadow: 0 10px 30px rgba(0,0,0,.08);
+}
+.hero + .page-content .intro-photo img { margin-top: 0; }
+
+/* ---------- Intro ---------- */
+.page-content { padding: 56px 0 72px; }
+.intro { display: grid; grid-template-columns: 200px 1fr; gap: 40px; align-items: start; }
+.intro.no-photo { grid-template-columns: 1fr; }
+.intro-photo img {
+  width: 200px; height: 200px; object-fit: cover; border-radius: 50%;
+  border: 4px solid #fff; box-shadow: 0 1px 0 var(--rule), 0 8px 24px rgba(0,0,0,.08);
+}
+.intro-tagline { color: var(--muted); font-size: .98rem; margin-bottom: 1.2em; }
+.job-market {
+  display: inline-block; background: var(--accent-soft); color: var(--accent);
+  border-left: 3px solid var(--accent); padding: .45em .9em; border-radius: 4px;
+  font-weight: 500; font-size: .95rem;
+}
+.intro-actions { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 1.4em; }
+.btn {
+  display: inline-block; padding: .55em 1.25em; border-radius: 6px;
+  background: var(--accent); color: #fff; font-weight: 500; font-size: .93rem;
+  border: 1px solid var(--accent); transition: background .15s, color .15s;
+}
+.btn:hover { background: #17463a; text-decoration: none; }
+.btn-ghost { background: transparent; color: var(--accent); }
+.btn-ghost:hover { background: var(--accent-soft); }
+
+/* ---------- Papers ---------- */
+.paper-item { padding: 1.1em 0 1.2em; border-bottom: 1px dashed var(--rule); }
+.paper-item:last-child { border-bottom: 0; }
+.paper-title { font-size: 1.12rem; margin: 0 0 .25em; }
+.paper-title a { color: var(--ink); }
+.paper-title a:hover { color: var(--accent); }
+.paper-authors, .paper-venue { margin: 0 0 .2em; color: var(--muted); font-size: .95rem; }
+.paper-links { margin: .5em 0 0; display: flex; gap: 8px; }
+.tag {
+  font-size: .75rem; font-weight: 600; letter-spacing: .05em; text-transform: uppercase;
+  padding: .15em .65em; border: 1px solid var(--accent); border-radius: 999px;
+}
+.tag:hover { background: var(--accent); color: #fff; text-decoration: none; }
+.paper-keywords { margin: .4em 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.chip { font-size: .78rem; background: #efede6; color: var(--muted); padding: .1em .6em; border-radius: 4px; }
+.abstract-toggle { margin-top: .5em; }
+.abstract-toggle summary {
+  cursor: pointer; color: var(--accent); font-size: .88rem; font-weight: 500;
+  list-style: none; display: inline-flex; align-items: center; gap: .35em;
+}
+.abstract-toggle summary::-webkit-details-marker { display: none; }
+.abstract-toggle summary::before { content: "▸"; }
+.abstract-toggle[open] summary::before { content: "▾"; }
+.abstract-toggle p {
+  margin: .6em 0 0; padding: .8em 1em; background: #fff; border: 1px solid var(--rule);
+  border-radius: 6px; font-size: .95rem;
+}
+.presentations-label { margin: .6em 0 .1em; font-size: .8rem; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: .08em; }
+.pres-inline .pres { display: block; font-size: .93rem; }
+
+/* ---------- News ---------- */
+.news-list { list-style: none; padding: 0; margin: 0; }
+.news-list li { display: grid; grid-template-columns: 90px 1fr; gap: 16px; padding: .55em 0; border-bottom: 1px dashed var(--rule); }
+.news-list li:last-child { border-bottom: 0; }
+.news-date { color: var(--muted); font-size: .9rem; font-variant-numeric: tabular-nums; }
+
+/* ---------- Contact ---------- */
+.contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; margin: 1.5em 0; }
+.label { font-size: .78rem; font-weight: 600; text-transform: uppercase; letter-spacing: .1em; color: var(--muted); margin: 0 0 .2em; }
+.profile-links a { display: block; }
+
+/* ---------- Teaching ---------- */
+.cv-list { list-style: none; padding: 0; margin: 1em 0; }
+.cv-list li { display: flex; justify-content: space-between; gap: 20px; padding: .8em 0; border-bottom: 1px dashed var(--rule); }
+.cv-date { color: var(--muted); white-space: nowrap; font-size: .93rem; }
+.cv-note { color: var(--muted); font-size: .93rem; }
+
+/* ---------- Footer ---------- */
+.site-footer { border-top: 1px solid var(--rule); padding: 28px 0 36px; font-size: .9rem; color: var(--muted); }
+.footer-wrapper { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
+.footer-links { display: flex; gap: 18px; flex-wrap: wrap; }
+.footer-copy { margin: 0; }
+
+/* ---------- Mobile ---------- */
+@media (max-width: 680px) {
+  body { font-size: 16px; }
+  .page-content { padding-top: 36px; }
+  .intro { grid-template-columns: 1fr; gap: 20px; text-align: left; }
+  .intro-photo img { width: 140px; height: 140px; }
+  .hero { height: 200px; }
+  .hero-credit { font-size: .65rem; }
+  .hero + .page-content { margin-top: -40px; }
+  .hero + .page-content .intro { padding: 22px 20px; }
+  h1 { font-size: 1.8rem; }
+  .nav-toggle-label { display: flex; flex-direction: column; gap: 5px; cursor: pointer; padding: 8px; }
+  .nav-toggle-label span { width: 22px; height: 2px; background: var(--ink); }
+  .site-nav {
+    display: none; width: 100%; flex-direction: column; gap: 0; padding: 6px 0 14px;
+  }
+  .site-nav a { padding: 8px 0; }
+  .nav-wrapper { flex-wrap: wrap; }
+  .nav-toggle:checked ~ .site-nav { display: flex; }
+  .contact-grid { grid-template-columns: 1fr; gap: 8px; }
+  .news-list li { grid-template-columns: 1fr; gap: 0; }
+  .cv-list li { flex-direction: column; gap: 2px; }
+}

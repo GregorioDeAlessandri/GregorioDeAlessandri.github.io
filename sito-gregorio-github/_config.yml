@@ -1,0 +1,67 @@
+# ============================================================
+# IMPOSTAZIONI DEL SITO — modifica qui nome, email, link
+# Lascia un valore a "" per nascondere quell'elemento.
+# ============================================================
+
+title: "Gregorio De Alessandri"
+tagline: "PhD Candidate in Economics"
+description: >-
+  Personal academic website of Gregorio De Alessandri, PhD candidate in Economics
+  at Ca' Foscari University of Venice. Research on integrated assessment models of
+  the climate–economy system, climate damages, forests and ecosystem services.
+
+url: "https://gregoriodealessandri.it"
+baseurl: ""
+lang: en
+
+author:
+  name: "Gregorio De Alessandri"
+  # CONTROLLA: sul vecchio sito c'era "dealessandr" (senza la i finale)
+  email: "gregorio.dealessandr@unive.it"
+  affiliation: "Ca' Foscari University of Venice"
+  department: "Department of Economics"
+
+# Riga "job market" in evidenza in homepage. Lascia "" per nasconderla.
+job_market: "I am on the academic job market and available from September 2027."
+
+# Percorso del CV. Carica il PDF in assets/pdf/cv.pdf oppure incolla un link
+# (es. Google Drive). Lascia "" per nascondere il pulsante.
+cv: "/assets/pdf/cv.pdf"
+
+# Foto profilo: carica assets/images/profile.jpg e scrivi qui il percorso.
+# Lascia "" per non mostrare la foto.
+photo: ""
+
+# Quadro in testata (homepage). Carica l'immagine in assets/images/hero.jpg
+# (larga almeno 1800 px). Lascia hero_image: "" per non mostrarla.
+hero_image: "/assets/images/hero.jpg"
+hero_credit: "Albert Bierstadt, <em>Among the Sierra Nevada, California</em> (1868), Smithsonian American Art Museum — public domain"
+
+# Profili esterni — "" = nascosto
+social:
+  orcid: "https://orcid.org/0009-0008-2776-391X"
+  google_scholar: ""
+  github: ""
+  linkedin: ""
+  researchgate: ""
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+collections:
+  publications:
+    output: false
+  wip:
+    output: false
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: "default"
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock

@@ -1,0 +1,37 @@
+---
+layout: default
+title: Home
+permalink: /
+hero: true
+---
+
+<section class="intro{% if site.photo == '' %} no-photo{% endif %}">
+  {% if site.photo != "" %}<div class="intro-photo"><img src="{{ site.photo | relative_url }}" alt="Photo of {{ site.author.name }}"></div>{% endif %}
+  <div class="intro-text">
+    <h1>{{ site.author.name }}</h1>
+    <p class="intro-tagline">{{ site.tagline }} &middot; {{ site.author.department }}, {{ site.author.affiliation }}</p>
+    {% if site.job_market != "" %}<p class="job-market">{{ site.job_market }}</p>{% endif %}
+    <p>I am a PhD candidate in Economics at Ca' Foscari University of Venice, supervised by Carlo Giupponi and Alessandro Spiganti; my thesis is titled <em>Accounting for Nature</em>. My research uses integrated assessment models (IAMs) of the climate–economy system to study how climate change damages ecosystems, with a focus on forests and ecosystem services, and how these damages feed back into the economy.</p>
+    <p>I am also a Junior Researcher at the <a href="https://www.feem.it/" target="_blank" rel="noopener">Fondazione Eni Enrico Mattei (FEEM)</a>, where I work on integrating ecosystem services into integrated assessment models within the ADAPT@VE research programme.</p>
+    <p><strong>Research interests:</strong> Climate Economics, Integrated Assessment Models, Climate Damages, Ecosystem Services, Forests.</p>
+    <p><strong>Visiting:</strong> Climate Change Research Program (PINCC) and Institute for Atmospheric Sciences and Climate Change (ICAyCC), UNAM, Mexico City (January&ndash;July 2026).</p>
+    <p class="intro-actions">
+      {% if site.cv != "" %}<a class="btn" href="{% if site.cv contains '://' %}{{ site.cv }}{% else %}{{ site.cv | relative_url }}{% endif %}" target="_blank" rel="noopener">Download CV</a>{% endif %}
+      <a class="btn btn-ghost" href="mailto:{{ site.author.email }}">Get in touch</a>
+    </p>
+  </div>
+</section>
+
+<section id="research">
+<h2>Research</h2>
+{% include research.html %}
+</section>
+
+<section id="news">
+<h2>News</h2>
+<ul class="news-list">
+{% for n in site.data.news %}
+  <li><span class="news-date">{{ n.date }}</span><span class="news-text">{{ n.text }}</span></li>
+{% endfor %}
+</ul>
+</section>
