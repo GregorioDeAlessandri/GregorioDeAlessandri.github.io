@@ -145,6 +145,12 @@ p { margin: 0 0 1em; }
 .label { font-size: .78rem; font-weight: 600; text-transform: uppercase; letter-spacing: .1em; color: var(--muted); margin: 0 0 .2em; }
 .profile-links a { display: block; }
 
+/* ---------- Teaching ---------- */
+.cv-list { list-style: none; padding: 0; margin: 1em 0; }
+.cv-list li { display: flex; justify-content: space-between; gap: 20px; padding: .8em 0; border-bottom: 1px dashed var(--rule); }
+.cv-date { color: var(--muted); white-space: nowrap; font-size: .93rem; }
+.cv-note { color: var(--muted); font-size: .93rem; }
+
 /* ---------- Footer ---------- */
 .site-footer { border-top: 1px solid var(--rule); padding: 28px 0 36px; font-size: .9rem; color: var(--muted); }
 .footer-wrapper { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
@@ -172,4 +178,5 @@ p { margin: 0 0 1em; }
   .nav-toggle:checked ~ .site-nav { display: flex; }
   .contact-grid { grid-template-columns: 1fr; gap: 8px; }
   .news-list li { grid-template-columns: 1fr; gap: 0; }
+  .cv-list li { flex-direction: column; gap: 2px; }
 }
